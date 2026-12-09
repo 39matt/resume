@@ -32,6 +32,29 @@ jobs:
         run: |
           mkdir -p public
           cp final.pdf public/final.pdf
+          cat > public/index.html <<'EOF'
+          <!doctype html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="description" content="Matija Todosijević's resume">
+            <title>Matija Todosijević — Resume</title>
+            <style>
+              html, body { height: 100%; margin: 0; }
+              body { display: flex; flex-direction: column; font: 16px system-ui, sans-serif; }
+              header { padding: .75rem 1rem; text-align: center; }
+              header a { color: #0969da; }
+              main { flex: 1; }
+              iframe { border: 0; width: 100%; height: 100%; }
+            </style>
+          </head>
+          <body>
+            <header>Resume PDF — <a href="final.pdf">Open or download</a></header>
+            <main><iframe src="final.pdf" title="Matija Todosijević's resume"></iframe></main>
+          </body>
+          </html>
+          EOF
 
       - uses: actions/configure-pages@v5
 
