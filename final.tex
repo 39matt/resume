@@ -1,0 +1,182 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Matija Todosijević} \\ \vspace{2pt}
+    \textbf{\small Go Backend Engineer $|$ Distributed Systems \& Microservices} \\ \vspace{2pt}
+    \small
+    Niš, Serbia $|$
+    +381 61-691-1290 $|$
+    \href{mailto:matija.todosijevic.i4@gmail.com}{\underline{matija.todosijevic.i4@gmail.com}} $|$
+    \href{https://linkedin.com/in/todosijevicmatija/}{\underline{linkedin.com/in/todosijevicmatija}} $|$
+    \href{https://github.com/39matt}{\underline{github.com/39matt}}
+    \vspace{-6pt}
+\end{center}
+
+\section{Summary}
+\small{Early-career backend engineer with a deep curiosity for Go and microservices. While at the beginning of my professional journey, I learn by building and stress-testing real systems, diagnosing bottlenecks and fixing them. Backed by 1.5+ years of production backend experience and a B.Sc. in Computer Science. Looking for a role where strong engineering culture comes standard and where I can grow fast.}
+\vspace{-6pt}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Niš, Faculty of Electronic Engineering}{Nov 2026 -- Present}
+      {M.Sc. in Computing and Informatics (Module: Software Engineering)}{Niš, Serbia}
+    \resumeSubheading
+      {University of Niš, Faculty of Electronic Engineering}{Oct 2021 -- Nov 2026}
+      {B.Sc. in Electrical Engineering and Computing (Module: Computing and Informatics)}{Niš, Serbia}
+  \resumeSubHeadingListEnd
+
+  \section{Technical Skills}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Go (Golang), TypeScript, SQL, Python} \\
+     \textbf{Backend}{: Microservices, gRPC, REST APIs, Concurrency Control, Clean Architecture, OAuth2, Next.js} \\
+     \textbf{Databases \& Messaging}{: PostgreSQL, MQTT, NATS, Firebase} \\
+     \textbf{Cloud, DevOps \& Observability}{: Docker, Docker Compose, Terraform, AWS, OpenTelemetry, k6, Linux, Git} \\
+     \textbf{Spoken Languages}{: Serbian (Native), English (C1 -- Full Professional Proficiency), German (A2)}
+    }}
+ \end{itemize}
+\vspace{-8pt}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+
+   \resumeSubheading
+  {Clipify (Balkan Clipping Agency) $|$ \href{https://www.clipify.rs}{\emph{www.clipify.rs}}}{Jan 2025 -- Sep 2026}
+  {Full-Stack Developer}{Niš, Serbia}
+ \resumeItemListStart
+    \resumeItem{Built a high-throughput backend to track and aggregate 500M+ video views, optimizing for data ingestion speed and reliable state management across 400+ daily active users.}
+    \resumeItem{Implemented OAuth2 flows and integrated Discord, Instagram, TikTok and YouTube APIs to handle cross-platform identity linking and real-time social media data syncing.}
+    \resumeItem{Wrote the core logic for automated campaign calculations and budget caps, ensuring precise tracking of view counts.}
+    \resumeItem{Developed a Next.js dashboard that visualizes massive datasets from multiple concurrent campaigns, focusing on low-latency data fetching and clean, functional UI for clients.}
+    \resumeItem{Built a fully functional Discord bot in Golang as a technical proof-of-concept, replicating core platform features directly within chat to expand user reach.}
+\resumeItemListEnd
+
+  \resumeSubheading
+      {Freelance}{Jan 2025 -- Jun 2025}
+      {Software Engineer}{Niš, Serbia}
+      \resumeItemListStart
+        \resumeItem{\textbf{Geophysical Telemetry Pipeline:} Built a Python serial ingestion interface synchronizing 115,200 baud NMEA GNSS feeds with SEG-Y seismic traces at 60 ms intervals for millisecond-level temporal alignment.}
+        \resumeItem{\textbf{Boeing 777 Electronic Checklist:} Developed an interactive C\#/Unity cockpit checklist simulator with conditional state-machine branching deployed to WebGL (\href{https://39matt.itch.io/b777}{\underline{Live Demo}}).}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+    \resumeProjectHeading
+{\textbf{\href{https://github.com/39matt/tickets4u}{Ticketing Microservices Platform on AWS}} $|$ \emph{Go, PostgreSQL, Docker, AWS ECS, OpenTelemetry, k6}}{2026}
+\resumeItemListStart
+    \resumeItem{Built a 3-service ticketing backend in Go backed by PostgreSQL on Amazon RDS, optimizing for high-concurrency booking throughput and reliable transactional state management.}
+    \resumeItem{Deployed containerized services on AWS ECS Fargate behind an Application Load Balancer, integrating OpenTelemetry, AWS X-Ray, and CloudWatch for distributed tracing and real-time metrics.}
+    \resumeItem{Wrote the core booking logic using pessimistic row-level locking and bounded connection pooling, ensuring zero overselling race conditions under peak concurrent load.}
+    \resumeItem{Implemented structured JSON logging and correlated trace instrumentation across services, focusing on fast bottleneck diagnosis and database lock contention visibility.}
+    \resumeItem{Executed high-concurrency stress and spike tests with k6, verifying zero lost updates across concurrent booking bursts and validating horizontal scaling.}
+\resumeItemListEnd
+\clearpage
+\resumeProjectHeading
+    {\textbf{\href{https://github.com/39matt/Microservices}{IoT Microservices Ecosystem}} $|$ \emph{Go, ASP.NET Core, Python, MQTT, gRPC, Docker}}{2025}
+    \resumeItemListStart
+        \resumeItem{Engineered a distributed system of 7 microservices to process environmental sensor data, utilizing gRPC for high-performance internal communication and REST for external API access.}
+        \resumeItem{Developed a Go-based Data Manager for PostgreSQL persistence and an Event Manager to handle threshold detection via Mosquitto MQTT broker.}
+        \resumeItem{Integrated a Machine Learning as a Service (MLaaS) component using FastAPI and scikit-learn to provide 5-hour predictive analytics on time-series telemetry data.}
+        \resumeItem{Built a real-time monitoring dashboard with Next.js, visualizing live event streams and ML inferences from MQTT and NATS message brokers.}
+    \resumeItemListEnd
+    \resumeSubHeadingListEnd
+\section{Leadership \& Honors}
+    \resumeSubHeadingListStart
+        \resumeSubheading{SICEF (Student Innovation Center)}{2024 -- Mar 2025}
+        {President}{Niš, Serbia}
+        \resumeItemListStart
+            \resumeItem{Directed organizational strategy, budgeting, and cross-functional teams across engineering, logistics, and partnerships to deliver the \textbf{SICEF Hackathon} and \textbf{Technology'n'Trends Conference}.}
+            \resumeItem{Streamlined internal project workflows and task ownership, improving execution cadence and team accountability across concurrent student initiatives.}
+            \resumeItem{Led sponsor outreach and university coordination, securing funding, infrastructure, and industry mentorship for student engineering events.}
+        \resumeItemListEnd
+
+        \resumeSubheading{}{Mar 2022 -- 2024}
+        {Member}{Niš, Serbia}
+        \resumeItemListStart
+            \resumeItem{Executed technical operations, participant support, and event logistics for the annual SICEF Hackathon and Technology'n'Trends Conference.}
+            \resumeItem{Collaborated on peer workshops and student outreach programs connecting Computer Science students with local software engineering teams.}
+        \resumeItemListEnd
+
+        \resumeSubheading{ITEF Case Study}{Oct 2023}
+        {1st Place Winner}{Niš, Serbia}
+        \resumeItemListStart
+            \resumeItem{Designed a drone-assisted first-response concept for police disaster relief operations.}
+        \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+\end{document}
